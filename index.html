@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio d’Amil, étudiant en BTS SIO option SLAM : projets, veille technologique, épreuve E5, stages et contact.">
+  <meta name="theme-color" content="#0c0a12">
+  <title>Amil Bouali, portfolio BTS SIO SLAM</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..600,0..100&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="lien-evitement" href="#contenu">Aller au contenu</a>
+
+  <!-- ============ Barre de navigation fixe + menu mobile ============ -->
+  <header class="barre" id="barre">
+    <div class="conteneur barre-interieur">
+      <a class="marque" href="#accueil"><span data-identite="prenom">Amil</span></a>
+
+      <button class="menu-bouton" type="button" id="menu-bouton" aria-expanded="false" aria-controls="menu">
+        <span class="sr-only">Menu</span>
+        <span class="menu-barres" aria-hidden="true"></span>
+      </button>
+
+      <nav class="menu" id="menu" aria-label="Navigation principale">
+        <ul class="menu-liste">
+          <li><a href="#accueil">Accueil</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#projets">Projets</a></li>
+          <li><a href="#veille">Veille</a></li>
+          <li><a href="#e5">Épreuve E5</a></li>
+          <li><a href="#stages">Stages</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ============ 1. Accueil ============ -->
+    <section class="section accueil" id="accueil">
+      <div class="conteneur accueil-grille">
+        <div class="accueil-texte">
+          <h1 class="accueil-titre">Des applications métier, de la base de données à l’écran.</h1>
+          <p class="accueil-lead">
+            Je suis <span data-identite="prenom">Amil</span>, étudiant en deuxième année de BTS SIO, option SLAM.
+            Spécialités : développement logiciel, développement web, applications, bases de données et conception.
+          </p>
+          <div class="actions">
+            <a class="bouton bouton-plein" href="#projets">Voir les projets</a>
+            <a class="bouton" href="#e5">Accéder à l’épreuve E5</a>
+            <a class="bouton" href="assets/cv/CV-Amil-Bouali.pdf" download>Télécharger le CV</a>
+            <a class="lien" href="#contact">Me contacter</a>
+          </div>
+        </div>
+
+        <aside class="accueil-fiche" aria-label="Résumé du profil">
+          <dl>
+            <div><dt>Statut</dt><dd>Étudiant, 2e année</dd></div>
+            <div><dt>Formation</dt><dd>BTS SIO, option SLAM</dd></div>
+            <div><dt>Établissement</dt><dd>Lycée des Métiers La Tournelle</dd></div>
+            <div><dt>Épreuve E5</dt><dd>Session 2027</dd></div>
+          </dl>
+        </aside>
+      </div>
+
+      <div class="conteneur">
+        <div class="apercu" id="apercu"></div>
+      </div>
+    </section>
+
+    <!-- ============ 2. À propos ============ -->
+    <section class="section" id="apropos">
+      <div class="conteneur">
+        <header class="section-entete">
+          <h2>À propos</h2>
+          <p>Mon parcours, la formation suivie et les outils que j’utilise.</p>
+        </header>
+
+        <div class="apropos-grille">
+          <div>
+            <h3 class="sous-titre">Parcours</h3>
+            <dl class="fiche-liste">
+              <div><dt>Baccalauréat</dt><dd>STI2D, option systèmes d’information et numérique, lycée Jean-Jaurès, Argenteuil, 2020-2023</dd></div>
+              <div><dt>BUT GEII</dt><dd>IUT de Ville-d’Avray, 2023, une année, avant ma réorientation vers le BTS SIO</dd></div>
+              <div><dt>BTS SIO, option SLAM</dt><dd>Lycée des Métiers La Tournelle, deuxième année</dd></div>
+            </dl>
+
+            <h3 class="sous-titre">Expériences</h3>
+            <dl class="fiche-liste">
+              <div><dt>2024</dt><dd>Agent de sécurité, côté VIP au Parc des Princes (PSG)</dd></div>
+              <div><dt>2019</dt><dd>Animateur, encadrement d’un groupe d’enfants de 6 à 8 ans, Taverny</dd></div>
+            </dl>
+
+            <h3 class="sous-titre">Pourquoi le BTS SIO</h3>
+            <p>En Terminale STI2D, j’étais à l’aise sur les réseaux. J’ai voulu continuer dans cette voie.</p>
+            <p>
+              Après une année de BUT GEII, je me réoriente vers le BTS SIO. Mon parcours m’a donné des bases en électronique, en automatisme
+              et en informatique industrielle, que je veux approfondir dans les services informatiques. Mon projet professionnel est de devenir
+              développeur logiciel ou administrateur systèmes et réseaux.
+            </p>
+
+            <h3 class="sous-titre">Centres d’intérêt</h3>
+            <p>Football, pratiqué en club à bon niveau. Musique : cor, et piano. Voyages.</p>
+
+            <h3 class="sous-titre">Langues</h3>
+            <ul class="liste-simple">
+              <li>Français, langue maternelle</li>
+              <li>Anglais, niveau B1</li>
+            </ul>
+
+            <h3 class="sous-titre">Qualités</h3>
+            <p>Travail en équipe, créativité et sens de l’initiative, expérience en projet, persévérance.</p>
+          </div>
+
+          <div>
+            <h3 class="sous-titre">Le BTS SIO en bref</h3>
+            <p>
+              Le BTS Services informatiques aux organisations prépare à deux options. SISR (solutions d’infrastructure, systèmes et réseaux)
+              porte sur les serveurs et les réseaux. SLAM (solutions logicielles et applications métier) porte sur le développement et les données.
+              J’ai choisi SLAM parce que <span class="a-completer">[À compléter : ta motivation pour cette option]</span>.
+            </p>
+
+            <h3 class="sous-titre">Stack technique</h3>
+            <dl class="stack" id="stack"></dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 3. Projets ============ -->
+    <section class="section" id="projets">
+      <div class="conteneur">
+        <header class="section-entete">
+          <h2>Projets</h2>
+          <p>
+            Projets réalisés pendant la formation. Chaque projet présente le contexte, les objectifs, les technologies,
+            mon rôle et les preuves. Les captures et les liens sont à compléter.
+          </p>
+        </header>
+
+        <div class="filtres" role="group" aria-label="Filtrer par catégorie" id="filtres-categorie"></div>
+        <div class="filtres-techno">
+          <label for="filtre-techno">Technologie</label>
+          <select id="filtre-techno" class="filtre-select"></select>
+        </div>
+
+        <noscript><p>Les projets s’affichent avec JavaScript activé.</p></noscript>
+        <div id="liste-projets" class="projets"></div>
+        <p id="projets-vide" class="projet-vide" hidden>Aucun projet ne correspond à ce filtre.</p>
+      </div>
+    </section>
+
+    <!-- ============ 4. Veille technologique ============ -->
+    <section class="section" id="veille">
+      <div class="conteneur">
+        <header class="section-entete">
+          <h2>Veille technologique</h2>
+          <p>Ma méthode de veille, puis une fiche par sujet suivi.</p>
+        </header>
+
+        <h3 class="sous-titre">Méthode</h3>
+        <dl class="veille-methode" id="veille-methode"></dl>
+
+        <h3 class="sous-titre">Fiches de veille</h3>
+        <noscript><p>Les fiches de veille s’affichent avec JavaScript activé.</p></noscript>
+        <div id="veille-fiches"></div>
+      </div>
+    </section>
+
+    <!-- ============ 5. Épreuve E5 ============ -->
+    <section class="section" id="e5">
+      <div class="conteneur">
+        <header class="section-entete">
+          <h2>Épreuve E5</h2>
+          <p>
+            Cet espace relie mes projets et mes stages aux compétences du référentiel SLAM,
+            dans l’ordre du fil conducteur de l’oral.
+          </p>
+        </header>
+
+        <h3 class="sous-titre">Fil conducteur de l’oral</h3>
+        <ol class="fil">
+          <li>Qui suis-je</li>
+          <li>Présentation du BTS SIO</li>
+          <li>Présentation des activités</li>
+          <li>Stages</li>
+          <li>Veille technologique</li>
+          <li>Certifications (facultatif)</li>
+        </ol>
+
+        <h3 class="sous-titre">Tableau de synthèse des compétences</h3>
+        <p class="legende">
+          ● : correspondance proposée d’après le sujet du projet. À valider avec tes réalisations.
+        </p>
+        <div class="tableau-defile" id="synthese"></div>
+
+        <h3 class="sous-titre">Documents associés</h3>
+        <ul class="documents" id="documents"></ul>
+      </div>
+    </section>
+
+    <!-- ============ 6. Stages ============ -->
+    <section class="section" id="stages">
+      <div class="conteneur">
+        <header class="section-entete">
+          <h2>Stages</h2>
+          <p>Entreprise d’accueil, missions confiées et accès aux documents de stage.</p>
+        </header>
+
+        <p>Hors BTS : stage d’observation de sept jours chez Renault Digital, à Boulogne-Billancourt, en 2020, pour découvrir les métiers du digital.</p>
+
+        <dl class="stage-liste">
+          <div><dt>Entreprise d’accueil</dt><dd>WKM, à Paris, qui gère la plateforme communautaire foc-community.fr.</dd></div>
+          <div><dt>Période</dt><dd>Stage de première année, du 1er juin au 4 juillet 2026, soit cinq semaines à 35 heures par semaine.</dd></div>
+          <div><dt>Missions confiées</dt><dd>Refonte et amélioration de la plateforme foc-community.fr. Aide à la conception et au développement d’un système de gestion de tickets (HTML5, CSS3, Java).</dd></div>
+          <div>
+            <dt>Compétences développées</dt>
+            <dd>
+              Reliées au tableau de synthèse de l’épreuve E5.
+              Gérer le patrimoine informatique ; développer la présence en ligne de l’organisation ; travailler en mode projet ; organiser son développement professionnel.
+            </dd>
+          </div>
+          <div>
+            <dt>Documents</dt>
+            <dd>
+              <ul class="documents">
+                <li><a href="assets/documents/rapport-de-stage-amil-bouali.pdf" target="_blank" rel="noopener noreferrer">Rapport de stage (PDF)</a></li>
+                <li><a href="assets/documents/attestation-de-stage-amil-bouali.pdf" target="_blank" rel="noopener noreferrer">Attestation de stage (PDF)</a></li>
+              </ul>
+            </dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ 7. Certifications ============ -->
+    <section class="section" id="certifications">
+      <div class="conteneur">
+        <header class="section-entete">
+          <h2>Certifications</h2>
+          <p>
+            Certifications obtenues ou en cours, avec leurs justificatifs. Cette partie est facultative pour l’épreuve E5
+            et sera détaillée dans l’épreuve facultative EF3.
+          </p>
+        </header>
+
+        <div class="tableau-defile">
+          <table class="tableau tableau-certif" id="certifications-tableau"></table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. Contact ============ -->
+    <section class="section" id="contact">
+      <div class="conteneur">
+        <header class="section-entete">
+          <h2>Contact</h2>
+          <p>Une question sur un projet, une opportunité ou un échange professionnel ? Écris-moi.</p>
+        </header>
+
+        <div class="contact-grille">
+          <div class="contact-infos">
+            <h3 class="sous-titre">Me retrouver</h3>
+            <ul class="contact-liens">
+              <li><a data-lien="linkedin">LinkedIn</a></li>
+              <li><a data-lien="github">GitHub</a></li>
+              <li><a data-lien="email">Adresse e-mail</a></li>
+            </ul>
+          </div>
+
+          <form class="formulaire" id="formulaire" novalidate>
+            <input type="hidden" name="_subject" value="Nouveau message depuis le portfolio">
+
+            <div class="champ">
+              <label for="nom">Nom</label>
+              <input id="nom" name="nom" type="text" autocomplete="name" aria-describedby="erreur-nom">
+              <p class="erreur" id="erreur-nom" hidden></p>
+            </div>
+
+            <div class="champ">
+              <label for="email">Adresse e-mail</label>
+              <input id="email" name="email" type="email" autocomplete="email" aria-describedby="erreur-email">
+              <p class="erreur" id="erreur-email" hidden></p>
+            </div>
+
+            <div class="champ">
+              <label for="sujet">Sujet</label>
+              <select id="sujet" name="sujet" aria-describedby="erreur-sujet">
+                <option value="">Choisir un sujet</option>
+                <option value="Opportunité professionnelle">Opportunité professionnelle</option>
+                <option value="Question sur un projet">Question sur un projet</option>
+                <option value="Autre">Autre</option>
+              </select>
+              <p class="erreur" id="erreur-sujet" hidden></p>
+            </div>
+
+            <div class="champ">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" aria-describedby="erreur-message"></textarea>
+              <p class="erreur" id="erreur-message" hidden></p>
+            </div>
+
+            <div class="champ champ-case">
+              <input id="consentement" name="consentement" type="checkbox" aria-describedby="erreur-consentement">
+              <label for="consentement">J’accepte que mon message soit utilisé pour me répondre.</label>
+              <p class="erreur" id="erreur-consentement" hidden></p>
+            </div>
+
+            <!-- Piège à robots : ce champ reste vide pour un visiteur réel -->
+            <div class="pot-de-miel" aria-hidden="true">
+              <label for="_gotcha">Ne pas remplir</label>
+              <input id="_gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="bouton bouton-plein bouton-envoi" type="submit" id="envoyer">Envoyer le message</button>
+            <p class="formulaire-retour" id="formulaire-retour" role="status" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pied">
+    <div class="conteneur">
+      <p>© <span id="annee">2026</span> <span data-identite="nomComplet">Amil Bouali</span>. Site réalisé en HTML, CSS et JavaScript.</p>
+      <p>Dernière mise à jour : décembre 2026</p>
+    </div>
+  </footer>
+
+  <script src="js/donnees.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
