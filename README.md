@@ -60,3 +60,5 @@ Quelques points à traiter :
 ## 5. Veille technologique
 
 La fiche sur le Model Context Protocol cite la spécification officielle en version 2025-06-18. Une version plus récente existe (2026-07-28). Avant publication, vérifie laquelle tu veux citer, puis mets à jour la date de consultation dans `VEILLE.fiches`.
+
+
